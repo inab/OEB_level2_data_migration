@@ -185,6 +185,25 @@
 													"type": "string",
 													"title": "Title to be shown about the metric in a possible axis or legend",
 													"minLength": 1
+												},
+												"scale": {
+													"description": "Axis scale, either linear or log",
+													"type": "string",
+													"enum": ["linear", "log"],
+													"default": "linear"
+												},
+												"unit": {
+													"description": "Units shown",
+													"type": "string",
+													"minLength": 1
+												},
+												"min": {
+													"description": "Minimal inclusive allowed value",
+													"type": "number"
+												},
+												"max": {
+													"description": "Maximal inclusive allowed value",
+													"type": "number"
 												}
 											},
 											"unevaluatedProperties": false,
