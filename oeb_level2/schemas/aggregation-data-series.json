@@ -8,6 +8,17 @@
 			"type": "string",
 			"const": "aggregation-data-series"
 		},
+		"dates": {
+			"type": "object",
+			"properties": {
+				"modification": {
+					"type": "string",
+					"format": "date-time"
+				}
+			},
+			"required": ["modification"],
+			"unevaluatedProperties": false
+		},
 		"challenge_participants": {
 			"type": "array",
 			"items": {
